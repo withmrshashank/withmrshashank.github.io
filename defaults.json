@@ -1,0 +1,433 @@
+{
+ "version": 2,
+ "settings": {
+  "siteTitle": "Shashank Mishra",
+  "description": "Shashank Mishra, founder of AUR Ventures and social media & community manager in Prayagraj, India.",
+  "siteUrl": "",
+  "shareImage": "",
+  "searchConsole": "",
+  "gaId": "",
+  "metaPixel": "",
+  "linkedinId": "",
+  "adsense": "",
+  "customHead": "",
+  "customBody": ""
+ },
+ "profile": {
+  "name": "Shashank Mishra",
+  "initials": "SM",
+  "badge": "Founder, AUR Ventures",
+  "location": "Prayagraj, India",
+  "footerNote": "AUR Ventures",
+  "logo": "favicon.png"
+ },
+ "hero": {
+  "headline": "I build brands, communities and the *companies* behind them.",
+  "lede": "I’m Shashank Mishra, a social media and community manager turned founder. I run AUR Ventures, home to a digital marketing studio, a print studio and a scheduling tool in the making.",
+  "buttons": [
+   {
+    "text": "See my ventures →",
+    "link": "?p=ventures"
+   },
+   {
+    "text": "About me",
+    "link": "?p=about"
+   }
+  ]
+ },
+ "now": {
+  "label": "November 2026",
+  "openToWork": true,
+  "items": [
+   {
+    "title": "Growing AUR Studio",
+    "text": "Social, ads and community for medical and Web3 brands.",
+    "status": "ok"
+   },
+   {
+    "title": "Building a scheduling tool",
+    "text": "Our own post scheduler, starting with Instagram, LinkedIn and X.",
+    "status": "warn"
+   },
+   {
+    "title": "Writing and filming",
+    "text": "Notes from the work on the blog. Videos coming soon.",
+    "status": "blue"
+   }
+  ]
+ },
+ "facts": [
+  {
+   "value": "2+ yrs",
+   "label": "In social & community roles"
+  },
+  {
+   "value": "~40%",
+   "label": "Engagement lift, in both roles"
+  },
+  {
+   "value": "3",
+   "label": "Ventures under AUR"
+  },
+  {
+   "value": "7",
+   "label": "Platforms managed"
+  }
+ ],
+ "about": {
+  "title": "Hi, I’m Shashank.",
+  "subtitle": "Social media and community manager, founder of AUR Ventures, based in Prayagraj.",
+  "photo": "",
+  "intro": "I help brands become places people want to come back to, and I’m now building my own company around that work.",
+  "body": "I’ve spent over two years building and growing online communities across several brands and industries. My work covers content strategy, editorial calendars, organic growth, moderation and analytics on Instagram, Facebook, LinkedIn, X, YouTube, Telegram and Discord.\n\nIn December 2025 I started AUR Ventures. It has two working businesses: AUR Studio, a digital marketing studio focused on medical and Web3 brands, and AUR Printing Studio, a local print shop for flex banners and offline branding. I’m also building our own social media scheduling tool so the studio doesn’t depend on monthly subscriptions as it grows.\n\nI use AI-assisted workflows with ChatGPT and Claude to move faster on research, ideas and drafts, and spend the time saved on strategy and real conversations with communities.",
+  "skills": [
+   "Social media strategy",
+   "Community management",
+   "Moderation",
+   "Content calendars",
+   "Copywriting",
+   "Performance marketing",
+   "Audience research",
+   "Social listening",
+   "Analytics & reporting",
+   "AI-assisted workflows"
+  ],
+  "tools": [
+   "Meta Business Suite",
+   "Google Analytics",
+   "X Analytics",
+   "Buffer",
+   "Canva",
+   "Notion",
+   "ClickUp",
+   "Discord",
+   "Slack",
+   "Microsoft Teams",
+   "ChatGPT",
+   "Claude"
+  ],
+  "journey": [
+   {
+    "when": "Dec 2025 – now",
+    "title": "Founder",
+    "org": "AUR Ventures",
+    "text": "Running AUR Studio and AUR Printing Studio, and building our scheduling tool. Improved community engagement by about 40% with consistent, data-informed content."
+   },
+   {
+    "when": "Jul 2024 – Dec 2025",
+    "title": "Social Media & Community Manager",
+    "org": "Bitgoro Media",
+    "text": "Grew and moderated communities across several platforms, built content calendars and worked with the creative team. Lifted engagement by about 40% and improved response times."
+   },
+   {
+    "when": "2021 – 2024",
+    "title": "B.Sc. Biology / Biological Sciences",
+    "org": "Prof. Rajendra Singh University",
+    "text": "A science background that shapes how I write for healthcare brands."
+   }
+  ],
+  "certs": [
+   "Google Digital Marketing",
+   "HubSpot Social Media",
+   "Meta Social Media",
+   "English · professional",
+   "Hindi · native",
+   "German · elementary"
+  ]
+ },
+ "ventures": {
+  "title": "The companies I’m building",
+  "subtitle": "Everything sits under one parent company, so each business can stay focused on its own customers.",
+  "parent": {
+   "label": "Parent company",
+   "name": "AUR Ventures",
+   "text": "Founded in December 2025. AUR Ventures owns the studio, the print shop and the software we build in-house.",
+   "founded": "December 2025",
+   "based": "Prayagraj, India",
+   "role": "Founder"
+  },
+  "items": [
+   {
+    "name": "AUR Studio",
+    "status": "Taking clients",
+    "statusType": "ok",
+    "tagline": "Digital marketing studio for medical and Web3 brands.",
+    "handle": "@withaurstudio",
+    "email": "withaurstudio@gmail.com",
+    "logo": "",
+    "homeTitle": "Digital marketing for medical and Web3 brands",
+    "homeText": "Social media, performance ads, community and Google profile growth.",
+    "points": [
+     {
+      "title": "Social media management",
+      "text": "Planning, content and posting across the platforms your audience uses."
+     },
+     {
+      "title": "Performance marketing",
+      "text": "Ad campaigns managed for results, not just reach."
+     },
+     {
+      "title": "Community management",
+      "text": "Moderation, replies and rituals that keep members engaged."
+     },
+     {
+      "title": "Google profile growth",
+      "text": "A stronger Google Business Profile so local patients and customers find you."
+     },
+     {
+      "title": "Pricing",
+      "text": "Every brief is different, so we agree scope and cost together on a call."
+     }
+    ]
+   },
+   {
+    "name": "AUR Printing Studio",
+    "status": "Local · Prayagraj",
+    "statusType": "plain",
+    "tagline": "Print media and offline branding for businesses in the city.",
+    "handle": "",
+    "email": "",
+    "logo": "",
+    "homeTitle": "Print and offline branding in Prayagraj",
+    "homeText": "Flex banners and print media for local businesses.",
+    "points": [
+     {
+      "title": "Flex banners",
+      "text": "Shopfronts, events and promotions."
+     },
+     {
+      "title": "Print media",
+      "text": "Offline branding that matches a brand’s online look."
+     }
+    ]
+   },
+   {
+    "name": "Scheduling tool",
+    "status": "In development",
+    "statusType": "warn",
+    "tagline": "Our own social media scheduler, owned by AUR Ventures. Name coming soon.",
+    "handle": "",
+    "email": "",
+    "logo": "",
+    "homeTitle": "Our own social post scheduler",
+    "homeText": "Built from scratch so the studio owns its publishing stack.",
+    "points": [
+     {
+      "title": "Why build it",
+      "text": "Subscription tools get expensive as client work grows. Owning the tool keeps costs down and lets us shape it around how the studio works."
+     },
+     {
+      "title": "First version",
+      "text": "Scheduling and auto-posting to Instagram, LinkedIn and X, designed mobile-first."
+     },
+     {
+      "title": "What’s next",
+      "text": "Refine it in daily use, then apply for platform API approval and possibly open it to other teams."
+     }
+    ]
+   }
+  ]
+ },
+ "work": {
+  "title": "Selected work",
+  "subtitle": "Case studies, with the documents built in and the reasoning behind each choice.",
+  "items": [
+   {
+    "slug": "carewell",
+    "title": "30-day social strategy for a family clinic",
+    "client": "CareWell Family Clinic",
+    "badge": "Concept",
+    "badgeType": "plain",
+    "color": "care",
+    "cover": "",
+    "coverText": "Your neighbourhood care partner",
+    "summary": "Strategy, calendar and community workflow, with the full deck on the page.",
+    "featured": true,
+    "link": "",
+    "pageTitle": "CareWell Family Clinic",
+    "pageLabel": "Healthcare · Concept project",
+    "intro": "A social media strategy and 30-day content calendar for a small neighbourhood clinic starting from zero, with a small team and a modest budget.",
+    "deck": "carewell",
+    "meta": [
+     {
+      "label": "Role",
+      "value": "Strategy, content, community"
+     },
+     {
+      "label": "Platforms",
+      "value": "Instagram, Facebook, LinkedIn, YouTube, Telegram"
+     },
+     {
+      "label": "Deliverable",
+      "value": "17-slide strategy deck"
+     },
+     {
+      "label": "Type",
+      "value": "Portfolio concept, no client results claimed"
+     }
+    ],
+    "whys": [
+     {
+      "title": "Trust before volume",
+      "text": "People pick a clinic they trust, not the one that posts most. A small team also can’t sustain daily high-production content, so the plan favours a realistic cadence of useful posts."
+     },
+     {
+      "title": "Five platforms, one job each",
+      "text": "Instagram for visual stories, Facebook for events and local groups, LinkedIn for partnerships, YouTube for longer explainers, Telegram for reminders families forward to each other. Distinct jobs stop the team posting the same thing five times."
+     },
+     {
+      "title": "Useful first, promotional second",
+      "text": "Education and trust posts earn attention before conversion posts ask for appointments, so the ask feels like a natural next step."
+     },
+     {
+      "title": "Clinical guardrails",
+      "text": "Every tip ends with a nudge to see a qualified clinician, and clinical questions in comments go to staff. One wrong answer can undo months of trust."
+     },
+     {
+      "title": "A day-by-day calendar",
+      "text": "Platform, format, hook, call to action and objective for each post let a small team batch a week at a time and keep the pillars balanced."
+     },
+     {
+      "title": "KPIs, not invented numbers",
+      "text": "With no live data, the deck defines what to measure and how to test ads one variable at a time instead of showing made-up results."
+     }
+    ],
+    "numbers": [
+     {
+      "value": "30",
+      "label": "Days of planned posts with hooks and calls to action"
+     },
+     {
+      "value": "5",
+      "label": "Platforms in one message system"
+     },
+     {
+      "value": "4",
+      "label": "Step community workflow with clinical escalation"
+     },
+     {
+      "value": "5",
+      "label": "KPIs to track from day one"
+     }
+    ]
+   },
+   {
+    "slug": "aur-studio-channels",
+    "title": "Growing the studio in public",
+    "client": "AUR Studio",
+    "badge": "In progress",
+    "badgeType": "warn",
+    "color": "aur",
+    "cover": "",
+    "coverText": "AUR Studio’s own channels",
+    "summary": "The studio’s own social accounts double as a live case study. Results will be shared here as they come in.",
+    "featured": false,
+    "link": "?p=ventures",
+    "pageTitle": "",
+    "pageLabel": "",
+    "intro": "",
+    "deck": "",
+    "meta": [],
+    "whys": [],
+    "numbers": []
+   },
+   {
+    "slug": "bitgoro-media",
+    "title": "Community growth across platforms",
+    "client": "Bitgoro Media",
+    "badge": "2024–25",
+    "badgeType": "plain",
+    "color": "bit",
+    "cover": "",
+    "coverText": "From audience to community",
+    "summary": "Moderation, feedback loops and partner relationships that lifted engagement by about 40%.",
+    "featured": false,
+    "link": "?p=about",
+    "pageTitle": "",
+    "pageLabel": "",
+    "intro": "",
+    "deck": "",
+    "meta": [],
+    "whys": [],
+    "numbers": []
+   }
+  ]
+ },
+ "blog": {
+  "title": "Notes from the work",
+  "subtitle": "What I’m learning about communities, social media and building a small company."
+ },
+ "posts": [
+  {
+   "slug": "why-own-scheduler",
+   "title": "Why I’m building our own scheduling tool",
+   "date": "2026-11-16",
+   "draft": true,
+   "summary": "Buffer works well for us today. Here’s why AUR Ventures is building its own anyway.",
+   "body": "Right now AUR Studio schedules posts with Buffer, and it does the job. So why build our own?\n\n## Subscriptions grow with you\n\nEvery new client means more accounts, more seats and a bigger monthly bill. For a young studio, that cost climbs faster than revenue. Owning the tool turns an ever-growing subscription into something we control.\n\n## Built around how we work\n\nOff-the-shelf tools are made for everyone. Ours can be shaped around the way the studio plans, approves and publishes content, without paying for features we never use.\n\n## Starting small\n\nThe first version focuses on three platforms:\n\n- Instagram\n- LinkedIn\n- X\n\nIt’s designed for mobile first, because that’s where most of my day-to-day social work happens.\n\n## What comes next\n\nWe’ll use it daily inside the studio, fix what’s missing, then apply for official platform API approval. If it works as well as I hope, we may open it up to other teams too. I’ll share progress here as it happens.",
+   "cover": ""
+  },
+  {
+   "slug": "community-looked-after",
+   "title": "What makes a community feel looked after",
+   "date": "2026-11-15",
+   "draft": true,
+   "summary": "Lessons from growing communities across several platforms: voice, speed and closing the loop.",
+   "body": "Followers watch. Community members talk back, to the brand and to each other. Getting from one to the other comes down to a few habits.\n\n## One voice, everywhere\n\nMembers notice when replies sound like different people. A consistent brand voice across platforms tells people someone is paying attention.\n\n## Speed matters\n\nA quick, thoughtful reply does more for trust than a perfect one a day later. Improving response times was one of the biggest drivers of engagement in my work at Bitgoro Media.\n\n## Close the loop\n\nWhen members share feedback, pass it to the team and tell members what changed. People keep contributing when they can see their ideas go somewhere.\n\n## Set guardrails early\n\nClear guidelines and a plan for difficult questions protect the community. In healthcare, that means routing clinical questions to qualified staff, never answering them in a comment thread.\n\nNone of this is complicated. It just has to happen every day.",
+   "cover": ""
+  }
+ ],
+ "videos": {
+  "title": "Videos",
+  "subtitle": "Short videos on social media, community building and running AUR Ventures.",
+  "channelUrl": "https://www.youtube.com/@withmrshashank",
+  "items": []
+ },
+ "contact": {
+  "title": "Let’s talk",
+  "subtitle": "Hiring, collaborating, or need help with your brand’s social media? Write to me and I’ll reply within two days.",
+  "cards": [
+   {
+    "label": "Me, personally",
+    "title": "Roles, collaborations, speaking",
+    "text": "",
+    "email": "withmrshashank@gmail.com",
+    "links": [
+     {
+      "name": "LinkedIn",
+      "handle": "/in/withmrshashank",
+      "url": "https://www.linkedin.com/in/withmrshashank/"
+     },
+     {
+      "name": "Instagram",
+      "handle": "@withmrshashank",
+      "url": "https://www.instagram.com/withmrshashank/"
+     },
+     {
+      "name": "X",
+      "handle": "@withmrshashank",
+      "url": "https://x.com/withmrshashank"
+     },
+     {
+      "name": "YouTube",
+      "handle": "@withmrshashank",
+      "url": "https://www.youtube.com/@withmrshashank"
+     }
+    ]
+   },
+   {
+    "label": "AUR Studio",
+    "title": "Marketing for your brand",
+    "text": "For social media, ads, community or Google profile work for a medical or Web3 brand.",
+    "email": "withaurstudio@gmail.com",
+    "links": [
+     {
+      "name": "Instagram",
+      "handle": "@withaurstudio",
+      "url": "https://www.instagram.com/withaurstudio/"
+     }
+    ]
+   }
+  ]
+ }
+}
